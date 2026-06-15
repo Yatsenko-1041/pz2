@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+body {
+  background-color: #f4f7fa;
+  background-image: radial-gradient(at 50% 0%, rgba(59, 130, 246, 0.08) 0px, transparent 60%);
+  color: #1e293b;
+  margin: 0;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.app-layout { min-height: 100vh; padding-top: 40px; }
+.app-container { max-width: 850px; margin: 0 auto; padding: 0 20px 60px; }
+
+.hero-section { text-align: center; padding: 20px 20px 40px; max-width: 700px; margin: 0 auto; }
+.hero-section h1 { font-size: 42px; font-weight: 800; color: #0f172a; letter-spacing: -1.5px; line-height: 1.2; margin: 0; }
+.hero-section h1 span { color: #2563eb; }
+
+.task-section { background: #ffffff; border: 1px solid rgba(226, 232, 240, 0.8); border-radius: 24px; padding: 35px; margin-bottom: 30px; box-shadow: 0 4px 20px rgba(15, 23, 42, 0.02); }
+.section-title { font-size: 22px; font-weight: 700; color: #0f172a; margin-top: 0; margin-bottom: 25px; text-align: center; }
+
+/* Форма */
+.library-form { display: flex; gap: 12px; margin-bottom: 30px; }
+.library-form input { background: #f8fafc; border: 1px solid #e2e8f0; padding: 14px 18px; border-radius: 14px; color: #0f172a; font-size: 15px; flex: 1; font-family: inherit; transition: all 0.2s; }
+.library-form input:focus { outline: none; border-color: #3b82f6; background: #ffffff; box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1); }
+
+/* Кнопки загальні */
+.btn { padding: 14px 28px; border-radius: 14px; font-weight: 700; font-size: 15px; font-family: inherit; cursor: pointer; transition: all 0.2s; border: none; }
+.add-btn { background: #06b6d4; color: #ffffff; }
+.add-btn:hover { background: #0891b2; }
+.parse-btn { background: #0f172a; color: white; width: 100%; }
+.parse-btn:hover { background: #1e293b; }
+.color-btn { background: #ffffff; border: 2px solid; width: 100%; font-weight: bold; }
+
+/* Список карток */
+.book-list { display: flex; flex-direction: column; gap: 16px; }
+.book-item-wrapper { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; overflow: hidden; }
+.book-card { display: flex; justify-content: space-between; align-items: center; padding: 24px; gap: 20px; }
+
+.book-info h4 { color: #0f172a; margin: 0; font-size: 19px; font-weight: 700; }
+.author-name { color: #64748b; margin: 4px 0 0 0; font-size: 14px; }
+
+.info-actions { display: flex; gap: 16px; margin-top: 14px; }
+.info-toggle-btn, .add-desc-trigger-btn { background: none; border: none; font-size: 13.5px; font-weight: 700; cursor: pointer; padding: 0; font-family: inherit; transition: opacity 0.2s; }
+.info-toggle-btn { color: #2563eb; }
+.add-desc-trigger-btn { color: #0d9488; }
+.info-toggle-btn:hover, .add-desc-trigger-btn:hover { opacity: 0.7; }
+
+/* === НОВА СТИЛІЗАЦІЯ КНОПОК-ТЕГІВ === */
+.book-controls-modern {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Повністю перезаписуємо дефолтний вигляд кнопок браузера */
+.status-tag {
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  color: #64748b;
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  outline: none;
+  transition: all 0.2s ease-in-out;
+}
+
+.status-tag:hover {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+/* Колірна гама для увімкнених статусів */
+.status-tag.favorite.active {
+  background-color: #fef9c3;
+  border-color: #facc15;
+  color: #a16207;
+}
+
+.status-tag.read.active {
+  background-color: #dcfce7;
+  border-color: #4ade80;
+  color: #15803d;
+}
+
+.status-tag.wish.active {
+  background-color: #e0f2fe;
+  border-color: #38bdf8;
+  color: #0369a1;
+}
+
+/* Текстова кнопка видалення */
+.delete-text-btn {
+  background: transparent;
+  border: none;
+  color: #94a3b8;
+  padding: 8px 12px;
+  font-size: 13.5px;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.delete-text-btn:hover {
+  background: #fef2f2;
+  color: #ef4444;
+}
+
+/* Модальне вікно та опис */
+.book-description-panel { background: #f8fafc; padding: 20px 24px; border-top: 1px solid #e2e8f0; color: #475569; font-size: 14.5px; line-height: 1.6; }
+.modal-overlay { position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(15, 23, 42, 0.4); backdrop-filter: blur(8px); display: flex; align-items: center; justify-content: center; z-index: 1000; }
+.modal-content { background: #ffffff; border: 1px solid #e2e8f0; padding: 35px; border-radius: 24px; width: 100%; max-width: 500px; box-shadow: 0 25px 50px -12px rgba(15, 23, 42, 0.15); }
+.modal-content h3 { color: #0f172a; margin-top: 0; margin-bottom: 20px; font-size: 20px; font-weight: 700; }
+.modal-content textarea { width: 100%; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 14px; padding: 16px; color: #0f172a; font-family: inherit; font-size: 15px; resize: none; margin-bottom: 25px; box-sizing: border-box; }
+.modal-content textarea:focus { outline: none; border-color: #3b82f6; background: #ffffff; }
+.modal-actions { display: flex; justify-content: flex-end; gap: 12px; }
+.cancel-btn { background: #f1f5f9; color: #475569; }
+.save-btn { background: #06b6d4; color: white; }
+
+/* JSON коммьюніті дерево */
+.json-viewer { background: #0f172a; color: #e2e8f0; padding: 22px; border-radius: 16px; margin-top: 20px; overflow-x: auto; }
+.json-tree { list-style: none; padding-left: 20px; text-align: left; margin: 0; }
+.json-tree li { font-family: 'Courier New', monospace; font-size: 14.5px; margin: 6px 0; }
+.json-key { color: #38bdf8; }
+.json-value { color: #fb923c; }
+.json-bracket { color: #94a3b8; }
+
+.info-toggle-btn {
+  background: none;
+  border: none;
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0;
+  font-family: inherit;
+  color: #2563eb;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px; /* Статичний фіксований відступ між стрілкою та текстом */
+}
+
+.info-toggle-btn:hover {
+  opacity: 0.7;
+}
+
+/* Контейнер для стрілочки із фіксованою шириною */
+.arrow-icon {
+  display: inline-block;
+  width: 10px;
+  text-align: center;
+  transition: transform 0.2s ease-in-out; /* Плавний поворот */
+  font-size: 14px;
+  line-height: 1;
+}
+
+/* Коли опис відкритий, стрілочка просто дзеркально перевертається вгору */
+.arrow-icon.open {
+  transform: rotate(180deg);
+}

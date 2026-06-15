@@ -1,0 +1,163 @@
+.app-container {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+/* Секції для завдань */
+.task-section {
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 30px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.task-section h2 {
+  margin-top: 0;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 10px;
+  text-align: center;
+}
+
+/* Кнопки загальні */
+.btn {
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.color-btn { 
+  background: white; 
+  border: 2px solid #000; 
+}
+
+.parse-btn { 
+  background: #007bff; 
+  color: white; 
+  border: none; 
+}
+
+.parse-btn:hover {
+  background: #0056b3;
+}
+
+/* Форма та список для БІБЛІОТЕКИ */
+.library-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+
+.library-form input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  flex: 1;
+  font-size: 14px;
+}
+
+.add-btn { 
+  background: #28a745; 
+  color: white; 
+  border: none; 
+}
+
+.add-btn:hover {
+  background: #218838;
+}
+
+.book-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.book-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+}
+
+.book-info h4 { 
+  margin: 0; 
+  color: #222; 
+  font-size: 18px;
+}
+
+.book-info p { 
+  margin: 5px 0 0; 
+  font-size: 14px; 
+  color: #666; 
+}
+
+.book-controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.status-btn {
+  background: #f0f0f0;
+  border: 1px solid #ddd;
+  padding: 6px 12px;
+  font-size: 13px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.status-btn.active {
+  background: #ffc107;
+  border-color: #e0a800;
+  color: #000;
+}
+
+.delete-btn {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #c82333;
+}
+
+/* Стилі для JSON Парсера */
+.json-viewer {
+  background: #1e1e1e; 
+  color: #d4d4d4; 
+  padding: 15px; 
+  border-radius: 8px; 
+  margin-top: 15px;
+  overflow-x: auto;
+}
+
+.json-tree { 
+  list-style: none; 
+  padding-left: 20px; 
+  text-align: left; 
+}
+
+.json-tree li {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 14px;
+}
+
+.json-key { color: #9cdcfe; }
+.json-value { color: #ce9178; }
+.json-bracket { color: #dcdcdc; }

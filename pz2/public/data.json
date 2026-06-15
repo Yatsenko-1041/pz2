@@ -1,0 +1,10 @@
+{
+  "color": "#FF0000",
+  "projectInfo": {
+    "title": "Практична робота №2",
+    "author": "Студент ХНУРЕ",
+    "year": 2026
+  },
+  "technologies": ["React", "Vite", "JavaScript"],
+  "status": "Успішно розпарсено"
+}
